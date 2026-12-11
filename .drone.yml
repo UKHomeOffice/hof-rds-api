@@ -53,7 +53,7 @@ github_app_token_secrets_hof: &github_app_token_secrets_hof
 
 trigger:
   branch:
-    - master
+    <<: *include_default_and_feature_branches
 
 steps:
 
