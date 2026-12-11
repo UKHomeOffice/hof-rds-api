@@ -4,3 +4,6 @@ apps/**/translations/**/default.json
 LICENSE.md
 README.md
 CONTRIBUTING.md
+bin
+.droneignore
+.eslintignore
