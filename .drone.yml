@@ -200,7 +200,6 @@ steps:
       event: [ push, pull_request, tag ]
     depends_on:
       - setup
-      - check_tag_exists
 
   # Trivy Security Scanner for scanning nodejs packages in Yarn
   - name: scan_node_packages_amd64
