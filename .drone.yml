@@ -151,6 +151,8 @@ steps:
         include:
         <<: *include_default_and_feature_branches
       event: [push, pull_request, tag]
+    depends_on:
+      - setup
 
   - name: unit-tests
     <<: *node_image
@@ -161,6 +163,8 @@ steps:
         include:
         <<: *include_default_and_feature_branches
       event: [push, pull_request, tag]
+    depends_on:
+      - setup
 
   - name: integration-tests
     <<: *node_image
@@ -177,6 +181,8 @@ steps:
         include:
         <<: *include_default_and_feature_branches
       event: [push, pull_request, tag]
+    depends_on:
+      - setup
 
   - name: build_images
     pull: if-not-exists
